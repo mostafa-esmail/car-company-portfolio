@@ -1,0 +1,16 @@
+# OS files
+.DS_Store
+
+# Editor / IDE
+.vscode/
+
+# Environment
+.env
+
+#Denendencies
+
+# Logs
+*.log
+
+# Temp
+*.temp
