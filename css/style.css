@@ -23,6 +23,20 @@ body {
   color: #fff;
   padding: 15px 40px;
 }
+/*Styling logo*/
+.logo{
+  line-height: 1;
+}
+
+.logo a{
+  display: block;
+}
+
+.logo img{
+  max-height: 50px;
+  width: auto;
+  display: block;
+}
 
 .nav a {
   color: #fff;
