@@ -18,4 +18,3 @@ A business portfolio website built as a course example.
 - Teach project structure
 - Practice responsive layout
 - Simulate real client portfolio
-Test SSH!
