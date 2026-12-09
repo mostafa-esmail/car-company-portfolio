@@ -1,5 +1,4 @@
-# AutoDrive – Car Company Portfolio
-
+# Project Overview
 A business portfolio website built as a course example.
 
 ## Pages
